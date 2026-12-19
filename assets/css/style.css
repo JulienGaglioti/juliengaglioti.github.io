@@ -123,7 +123,16 @@ main { padding: 40px 0 64px; }
   gap: 8px;
   margin-top: 8px;
 }
-.links .email { margin-left: 8px; font-weight: 700; color: var(--teal-dark); }
+.links .email {
+  display: inline-block;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: inherit;
+  padding: 8px 8px;
+  border: 2px solid transparent;
+  color: var(--teal-dark);
+}
 
 /* ---------- Buttons ---------- */
 .btn {

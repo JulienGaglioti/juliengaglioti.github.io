@@ -11,7 +11,7 @@ const GAMES = [
     title: "Candy Luna Park",
     meta: "Sole game designer & programmer · 2021–2026",
     summary: "Candy-themed park management game, coming to Steam in 2027.",
-    image: "",
+    image: "assets/img/games/candy-luna-park.jpg",
     page: "games/candy-luna-park.html"
   },
   {
