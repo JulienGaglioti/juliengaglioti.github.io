@@ -36,10 +36,11 @@
     footer.innerHTML = `
       <div class="wrap">
         <span>© ${new Date().getFullYear()} Julien Gaglioti</span>
-        <span>
-          <a href="mailto:gaglioti.julien@gmail.com">Email</a>
+        <span class="footer-links">
+          <span class="email">gaglioti.julien@gmail.com</span>
           <a href="https://www.linkedin.com/in/julien-gaglioti/">LinkedIn</a>
           <a href="https://github.com/JulienGaglioti">GitHub</a>
+          <a href="https://juliengaglioti.itch.io/">itch.io</a>
         </span>
       </div>`;
   }
