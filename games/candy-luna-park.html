@@ -27,14 +27,89 @@
           <div class="placeholder video">Trailer or gameplay video</div>
 
           <h2>Overview</h2>
-          <p>What the game is and what the player does, in a few lines.</p>
+          <p>Candy Luna Park is a cozy management game set in a candy-themed amusement park. Players build attractions and kiosks, produce treats, decorate the park and keep their guests happy to make it grow. It's a joint project by ByTwice and IV Productions, coming to Steam in Q1 2027.</p>
 
           <h2>My contribution</h2>
           <ul>
-            <li>What I designed.</li>
-            <li>What I built.</li>
-            <li>A design decision and why I made it.</li>
+            <li>Sole game designer: I made every design decision, from the core loop to the guest simulation, within the project's budget.</li>
+            <li>Designed the resource economy, crafting, buildings, progression and guest behaviour.</li>
+            <li>Programmed most of the gameplay systems in Unity and C#, plus custom tools to tune them.</li>
+            <li>Ran task planning and stand-ups with the art team and contractors.</li>
           </ul>
+
+
+          <section class="case-study">
+            <p class="case-label">Case study</p>
+            <h2>Making a guest simulation players can read</h2>
+
+            <h3>1. The first version: simple, but too shallow</h3>
+            <p>The initial goal was a simple, casual-friendly park simulation.</p>
+            <ul>
+              <li><strong>Guest limit:</strong> each park section had a maximum number of guests, based on its level.</li>
+              <li><strong>Happiness:</strong> guests had a single happiness value. Only a few things lowered it, such as waiting too long in line or finding a building out of service (a broken attraction or an empty kiosk).</li>
+              <li><strong>Target guests:</strong> maximum guests × average happiness. At 50% happiness, the target was half the maximum.</li>
+              <li><strong>Spawning:</strong> about every 30 seconds, the game compared the current guests with the target, then added or removed guests to match.</li>
+            </ul>
+            <p><strong>What worked</strong></p>
+            <ul>
+              <li>The outcome was easy to understand: a higher level or happier guests meant more guests.</li>
+            </ul>
+            <p><strong>What didn't</strong></p>
+            <ul>
+              <li>There were few ways to influence guests at any given moment, so buildings felt similar.</li>
+              <li>Guests were so basic that players never had to change their approach, and the game became repetitive.</li>
+            </ul>
+
+            <h3>2. My solution: guests with needs and preferences</h3>
+            <p>Inspired by the needs and interests of guests in theme park design, and by games like The Sims and Two Point Museum, I rebuilt how guests work.</p>
+            <ul>
+              <li><strong>Five parameters:</strong> Energy, Food &amp; Drink, Fun, Wonder and Experience all contribute to happiness.</li>
+              <li><strong>Guest flow:</strong> the parameters drive happiness, visit time and spawn frequency. This replaced the old target number with a gradual change.</li>
+              <li><strong>Interests:</strong> each guest type prefers certain kiosks, attractions and decoration styles.</li>
+              <li><strong>Hidden traits:</strong> invisible values control behaviors such as littering, donating and patience in line.</li>
+              <li><strong>Decision-making:</strong> guests calculate the expected value of each available action. Each parameter has its own priority curve, so what a guest wants most changes during the visit.</li>
+              <li><strong>Progression:</strong> new guest profiles appear as the park grows, introducing new needs and steadily raising the challenge.</li>
+            </ul>
+            <div class="gallery">
+              <figure><a href="../assets/img/games/clp/curve-energy-food.png" target="_blank"><img src="../assets/img/games/clp/curve-energy-food.png" alt="Priority curve for Energy and Food &amp; Drink" loading="lazy"></a><figcaption>Energy and Food &amp; Drink: the emptier the need, the stronger the pull.</figcaption></figure>
+              <figure><a href="../assets/img/games/clp/curve-fun-wonder.png" target="_blank"><img src="../assets/img/games/clp/curve-fun-wonder.png" alt="Priority curve for Fun and Wonder" loading="lazy"></a><figcaption>Fun and Wonder: strong when empty, weakest in the middle, rising again when full.</figcaption></figure>
+            </div>
+            <figure class="wide-figure"><a href="../assets/img/games/clp/guest-profile-progression.png" target="_blank"><img src="../assets/img/games/clp/guest-profile-progression.png" alt="Table of guest profiles and their parameters" loading="lazy"></a><figcaption>Guest profile progression: traits, needs, interests and tolerances of each guest type, in unlock order. Click to enlarge.</figcaption></figure>
+
+            <h3>3. Playtesting: the depth was there, but players didn't notice</h3>
+            <p><strong>What worked</strong></p>
+            <ul>
+              <li>Players had many different ways to influence guests.</li>
+              <li>The feedback balloons showing guests' reactions were clear.</li>
+            </ul>
+            <figure class="wide-figure"><a href="../assets/img/games/clp/balloons.jpg" target="_blank"><img src="../assets/img/games/clp/balloons.jpg" alt="A guest reacting to a kiosk price with a balloon" loading="lazy"></a><figcaption>Feedback balloons: a guest reacts happily to a kiosk price.</figcaption></figure>
+            <p><strong>What didn't</strong></p>
+            <ul>
+              <li>Players didn't care much about keeping guests happy.</li>
+              <li>This was most visible when setting prices: they chose short-term profit over long-term planning.</li>
+              <li>They didn't feel the chain of consequences: unhappy guests → fewer guests → less money.</li>
+            </ul>
+            <figure class="wide-figure"><a href="../assets/img/games/clp/attraction-price.jpg" target="_blank"><img src="../assets/img/games/clp/attraction-price.jpg" alt="Setting the price of an attraction" loading="lazy"></a><figcaption>Setting an attraction price.</figcaption></figure>
+
+            <h3>4. Making the consequences visible</h3>
+            <p><strong>Quests that teach the system</strong></p>
+            <ul>
+              <li>Some quests now ask players to get happy reactions to prices, waiting times or the style of their decorations.</li>
+            </ul>
+            <figure class="wide-figure"><a href="../assets/img/games/clp/quest.jpg" target="_blank"><img src="../assets/img/games/clp/quest.jpg" alt="Quests asking for positive wait and price reactions" loading="lazy"></a><figcaption>Quests asking for positive reactions to waiting times and prices.</figcaption></figure>
+            <p><strong>A guest management screen</strong></p>
+            <ul>
+              <li>After a few levels, players unlock a simple screen showing how many guests they gain or lose because of their choices.</li>
+              <li>It also shows the current mix of guest profiles, so players can plan ahead by building what those guests like or producing more of certain treats.</li>
+            </ul>
+            <figure class="wide-figure"><a href="../assets/img/games/clp/guest-flow.jpg" target="_blank"><img src="../assets/img/games/clp/guest-flow.jpg" alt="Guest management screen with guest flow and complaints" loading="lazy"></a><figcaption>Guest management screen: how each need adds or removes guests, and the latest complaints.</figcaption></figure>
+            <figure class="wide-figure"><a href="../assets/img/games/clp/guest-profiles.jpg" target="_blank"><img src="../assets/img/games/clp/guest-profiles.jpg" alt="Guest management screen with the current guest profiles" loading="lazy"></a><figcaption>The current mix of guest profiles, with their needs, traits and favourite buildings and styles.</figcaption></figure>
+            <p><strong>Early result</strong></p>
+            <ul>
+              <li>In a recent playtest, players were more deliberate in how they managed guests, paying attention to their needs instead of only to short-term profit.</li>
+              <li>It was a single test, so my next step is to confirm this with more players.</li>
+            </ul>
+          </section>
 
           <h2>Screenshots</h2>
           <div class="gallery">

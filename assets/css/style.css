@@ -366,6 +366,28 @@ main { padding: 40px 0 64px; }
 figure { margin: 0; }
 figcaption { font-size: 0.85rem; color: var(--text-soft); margin-top: 6px; }
 
+/* Case study block on game pages */
+.case-study {
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+  padding-top: 28px;
+}
+.case-label {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--teal-light);
+  margin: 0 0 4px;
+}
+.case-study h2 { margin-top: 0; }
+.case-study h3 { margin-top: 1.8em; }
+.case-study .gallery img { aspect-ratio: auto; object-fit: contain; background: #fff; border: 1px solid var(--line); }
+.wide-figure { margin: 16px 0 24px; }
+.wide-figure img { width: 100%; border: 1px solid var(--line); border-radius: var(--radius); }
+.wide-figure .placeholder { border-radius: var(--radius); aspect-ratio: 21 / 9; }
+
 /* ---------- About page ---------- */
 .about-layout {
   display: grid;
