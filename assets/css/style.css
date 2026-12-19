@@ -350,6 +350,7 @@ main { padding: 40px 0 64px; }
 .game-text h2 { margin-top: 1.4em; }
 .game-text ul { padding-left: 1.2em; }
 .game-text li { margin-bottom: 0.4em; }
+.game-text ul ul { margin: 0.4em 0 0.2em; }
 
 .gallery {
   display: grid;

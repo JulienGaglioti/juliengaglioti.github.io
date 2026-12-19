@@ -22,19 +22,88 @@
       </div>
       <div class="game-layout">
         <div class="game-text">
-          <!-- Video: replace the placeholder with a YouTube embed, e.g.
-          <iframe class="video" src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-          <div class="placeholder video">Trailer or gameplay video</div>
-
           <h2>Overview</h2>
-          <p>What the game is and what the player does, in a few lines.</p>
+          <p>KORAMA is a roguelike about the pursuit of happiness, where one run is a whole life. You play cards to place pieces (people, things, activities, traits) on a small board. Three cores, Body, Heart and Mind, then walk paths across those pieces to trigger their abilities. Each round, you need to reach a happiness target, similar to the score targets in Balatro.</p>
+          <p>The game grew out of an earlier prototype of mine: a card-driven city builder with combat.</p>
 
-          <h2>My contribution</h2>
-          <ul>
-            <li>What I designed.</li>
-            <li>What I built.</li>
-            <li>A design decision and why I made it.</li>
-          </ul>
+          <section class="case-study">
+            <p class="case-label">Case study</p>
+            <h2>Lowering the mental load</h2>
+
+            <h3>1. The starting idea: a colored hex board</h3>
+            <figure class="wide-figure small"><div class="placeholder">The hex board</div></figure>
+            <ul>
+              <li><strong>Colored hexes:</strong> the board was a generated hex grid where every hex was red, yellow or blue. A piece could only sit on hexes of its own color, while a hybrid piece (for example, orange) could sit on either of its two colors.</li>
+              <li><strong>Shaped pieces:</strong> pieces came in different shapes, could be rotated, and had one ability per hex.</li>
+            </ul>
+            <p>The hex board was carried over from the city builder. It was far too complex:</p>
+            <ul>
+              <li>Early in a run, the board was too open for the color rule to matter. Later, the rule blocked almost every placement.</li>
+              <li>Having one ability per hex tied a card's size to its number of abilities, which was visually confusing.</li>
+            </ul>
+
+            <h3>2. The square grid</h3>
+            <p>I replaced the hex board with a fixed grid of 3 rows and 10 columns.</p>
+            <figure class="wide-figure small"><div class="placeholder">The first version of the square grid</div></figure>
+            <ul>
+              <li><strong>No colors on the board:</strong> a cell is either locked or unlocked. A piece's color only determines which core it counts for.</li>
+              <li><strong>Simple pieces:</strong> every piece is 1 to 3 cells wide, always horizontal, with no rotation.</li>
+              <li><strong>Abilities per card:</strong> abilities belong to the whole card, not to individual cells.</li>
+            </ul>
+            <p><strong>Result:</strong> placing a card became a quick choice between a few clear spots instead of many, and the board was much easier to read at a glance.</p>
+
+            <h3>3. Playtesting: still too much to think about</h3>
+            <p>Playtests of rounds 1–3 showed that the game was still mentally taxing, with no breathing room between big decisions.</p>
+            <figure class="wide-figure small"><div class="placeholder">A full board with a tooltip showing a count effect, a market with multiple options, and a big hand</div></figure>
+            <ul>
+              <li><strong>Too much to track:</strong> about half of the cards counted something ("per red card", "per Being"), with around 36 different counters in total.</li>
+              <li><strong>Too much to read:</strong> the open market, a mechanic borrowed from multiplayer board games, meant reading both the hand and the market every turn.</li>
+              <li><strong>No downtime:</strong> both actions, playing a card and focusing a core, were heavy decisions.</li>
+              <li><strong>No push and pull:</strong> cards were free, so there was no rhythm of saving up for the one you wanted, and the board filled up very quickly, putting even more effects in play at once.</li>
+            </ul>
+
+            <h3>4. Simplifying without losing depth</h3>
+            <ul>
+              <li><strong>Simpler cards:</strong> I reworked most of the cards.
+                <ul>
+                  <li>I cut "count" effects from about half of each card pool to 30%.</li>
+                  <li>I greatly reduced adjacency effects, so players don't have to worry as much about where they place each card.</li>
+                </ul>
+              </li>
+              <li><strong>Hidden market:</strong> the cards you gain are now random by default.
+                <ul>
+                  <li>At the start of the game, the player only needs to look at their hand.</li>
+                  <li>"Reveal" effects can still add visible options to the market, but this happens gradually.</li>
+                  <li>Visible options are cleared at the end of each round, so they never pile up.</li>
+                </ul>
+              </li>
+            </ul>
+            <figure class="wide-figure small"><div class="placeholder">The current board, with the hidden market and a smaller hand</div></figure>
+            <ul>
+              <li><strong>Lighter turns:</strong> not every turn is a big decision anymore.
+                <ul>
+                  <li>I added many cards that trigger once when played, so you can play them and forget about them.</li>
+                  <li>Expanding the board is now a main action, alongside playing a card and focusing a core. It takes a full turn but little thought: pick a cell, unlock it and collect its reward. It fills about 3 of the 12 turns in a round, spacing out the heavier decisions.</li>
+                </ul>
+              </li>
+              <li><strong>Resource costs:</strong> cards now cost resources (passion, physique or intellect), so the board fills up more slowly.
+                <ul>
+                  <li>Focusing a core collects resources, and playing a card spends them. This creates the rhythm that was missing.</li>
+                </ul>
+              </li>
+              <li><strong>Imprints:</strong> some cards can be removed from the board in exchange for a permanent effect. This frees up space, and it suits the theme: you let something go, but it stays with you.</li>
+            </ul>
+            <figure class="wide-figure small"><div class="placeholder">Imprints</div></figure>
+            <p><strong>Where the depth went:</strong> there is less to track, but cards still build on each other. Here, Body's path crosses three cards that each spend physique for a reward. Gym Buddy isn't even on the path, but it gives extra happiness every time physique is spent.</p>
+            <div class="gallery">
+              <figure><div class="placeholder">Tooltips for Swimming Lessons, Chalk Drawing, Hide and Seek and Gym Buddy</div></figure>
+              <figure><div class="placeholder">The Body path crossing the first three cards, with Gym Buddy off the path</div></figure>
+            </div>
+
+            <h3>5. Where it stands</h3>
+            <p>In my own playtests, these changes worked well together. I could focus on a few strategies and combos without having to keep track of a huge number of things.</p>
+            <p>I know the game inside out, though, so I'm not the best judge of its mental load. The next step is to repeat the round 1–3 playtests with other people and see whether they feel the difference too.</p>
+          </section>
 
           <h2>Screenshots</h2>
           <div class="gallery">
