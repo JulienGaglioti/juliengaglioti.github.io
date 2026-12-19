@@ -1,0 +1,71 @@
+// The list of games shown on the home page and on the section pages.
+// To add a game: copy one block, change the fields, and create its page in the "games" folder.
+//
+// section: "professional", "personal" or "jams"
+// image:   path to the card picture (leave "" to show a grey placeholder)
+// page:    the game's own page, inside the "games" folder
+
+const GAMES = [
+  {
+    section: "professional",
+    title: "Candy Luna Park",
+    meta: "Sole game designer & programmer · 2021–2026",
+    summary: "Candy-themed park management game, coming to Steam in 2027.",
+    image: "",
+    page: "games/candy-luna-park.html"
+  },
+  {
+    section: "personal",
+    title: "KORAMA",
+    meta: "Solo project · in development",
+    summary: "Roguelike engine-builder inspired by Balatro and tabletop games.",
+    image: "",
+    page: "games/korama.html"
+  },
+  {
+    section: "personal",
+    title: "Color Hex",
+    meta: "Solo project · prototype",
+    summary: "Scenario-based tactical RPG on a 3D hex battlefield.",
+    image: "",
+    page: "games/color-hex.html"
+  },
+  {
+    section: "personal",
+    title: "Personal project 3",
+    meta: "Placeholder",
+    summary: "Short description of the project.",
+    image: "",
+    page: "games/game-template.html"
+  },
+  {
+    section: "jams",
+    title: "Jam game 1",
+    meta: "Game jam name · year",
+    summary: "Short description of the jam game.",
+    image: "",
+    page: "games/game-template.html"
+  },
+  {
+    section: "jams",
+    title: "Jam game 2",
+    meta: "Game jam name · year",
+    summary: "Short description of the jam game.",
+    image: "",
+    page: "games/game-template.html"
+  },
+  {
+    section: "jams",
+    title: "Jam game 3",
+    meta: "Game jam name · year",
+    summary: "Short description of the jam game.",
+    image: "",
+    page: "games/game-template.html"
+  }
+];
+
+const SECTIONS = {
+  professional: { title: "Professional", page: "professional.html" },
+  personal: { title: "Personal projects", page: "personal.html" },
+  jams: { title: "Game jams", page: "jams.html" }
+};

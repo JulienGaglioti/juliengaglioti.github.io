@@ -1,2 +1,2 @@
 # juliengaglioti.github.io
-Portfolio
+Game Design portfolio
