@@ -114,6 +114,27 @@
       </div>`;
   }
 
+
+  // Image viewer: pictures with class "zoom" open on top of the page
+  const zooms = document.querySelectorAll("a.zoom");
+  if (zooms.length) {
+    const box = document.createElement("div");
+    box.className = "lightbox";
+    box.innerHTML = '<button type="button" class="lightbox-close" aria-label="Close">&times;</button><img alt="">';
+    document.body.appendChild(box);
+    const big = box.querySelector("img");
+    const close = () => { box.classList.remove("open"); big.src = ""; document.body.style.overflow = ""; };
+    zooms.forEach(a => a.addEventListener("click", e => {
+      e.preventDefault();
+      big.src = a.getAttribute("href");
+      big.alt = (a.querySelector("img") || {}).alt || "";
+      box.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }));
+    box.addEventListener("click", e => { if (e.target !== big) close(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  }
+
   // Game cards: any element with data-cards="professional" (or personal / jams)
   document.querySelectorAll("[data-cards]").forEach(el => {
     const section = el.dataset.cards;
