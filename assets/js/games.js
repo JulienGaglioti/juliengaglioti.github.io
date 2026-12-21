@@ -19,7 +19,7 @@ const GAMES = [
     title: "KORAMA",
     meta: "Solo project · in development",
     summary: "Roguelike engine-builder inspired by Balatro and tabletop games.",
-    image: "",
+    image: "assets/img/games/korama/capsule.jpg",
     page: "games/korama.html"
   },
   {

@@ -388,6 +388,7 @@ figcaption { font-size: 0.85rem; color: var(--text-soft); margin-top: 6px; }
 .wide-figure { margin: 16px 0 24px; }
 .wide-figure img { width: 100%; border: 1px solid var(--line); border-radius: var(--radius); }
 .wide-figure.small { max-width: 680px; }
+.wide-figure.plain img { border: 0; border-radius: 0; }
 .wide-figure .placeholder { border-radius: var(--radius); aspect-ratio: 21 / 9; }
 
 /* ---------- About page ---------- */
