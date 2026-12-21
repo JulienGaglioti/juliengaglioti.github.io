@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=2">
 </head>
 <body data-page="personal" data-root="../">
   <header class="site-header" data-header></header>
@@ -44,7 +44,7 @@
 
             <h3>2. The square grid</h3>
             <p>I replaced the hex board with a fixed grid of 3 rows and 10 columns.</p>
-            <figure class="wide-figure small"><a href="../assets/img/games/korama/starting-board.jpg" class="zoom"><img src="../assets/img/games/korama/starting-board.jpg" alt="The first version of the square grid" loading="lazy"></a><figcaption>The first version of the square grid.</figcaption></figure>
+            <figure class="wide-figure small"><a href="../assets/img/games/korama/starting-board.jpg" class="zoom"><img src="../assets/img/games/korama/starting-board.jpg" alt="Square grid, cleaner look" loading="lazy"></a><figcaption>Square grid, cleaner look.</figcaption></figure>
             <ul>
               <li><strong>No colors on the board:</strong> a cell is either locked or unlocked. A piece's color only determines which core it counts for.</li>
               <li><strong>Simple pieces:</strong> every piece is 1 to 3 cells wide, always horizontal, with no rotation.</li>
@@ -54,9 +54,9 @@
 
             <h3>3. Playtesting: still too much to think about</h3>
             <p>Playtests of rounds 1–3 showed that the game was still mentally taxing, with no breathing room between big decisions.</p>
-            <figure class="wide-figure small"><a href="../assets/img/games/korama/complex-board.jpg" class="zoom"><img src="../assets/img/games/korama/complex-board.jpg" alt="A full board, an open market and a big hand, with a count effect in the tooltip" loading="lazy"></a><figcaption>A full board, an open market and a big hand, with a count effect in the tooltip.</figcaption></figure>
+            <figure class="wide-figure small"><a href="../assets/img/games/korama/complex-board.jpg" class="zoom"><img src="../assets/img/games/korama/complex-board.jpg" alt="Start of run with full market" loading="lazy"></a><figcaption>Start of run with full market.</figcaption></figure>
             <ul>
-              <li><strong>Too much to track:</strong> about half of the cards counted something ("per red card", "per Being"), with around 36 different counters in total.</li>
+              <li><strong>Too much to track:</strong> about half of the cards counted something ("per red card", "per Being", "per size-3 card").</li>
               <li><strong>Too much to read:</strong> the open market, a mechanic borrowed from multiplayer board games, meant reading both the hand and the market right after the run started.</li>
               <li><strong>No downtime:</strong> both actions, playing a card and focusing a core, were heavy decisions.</li>
               <li><strong>No push and pull:</strong> cards were free, so there was no rhythm of saving up for the one you wanted, and the board filled up very quickly, putting even more effects in play at once.</li>
@@ -78,7 +78,7 @@
                 </ul>
               </li>
             </ul>
-            <figure class="wide-figure small"><a href="../assets/img/games/korama/simple-board.jpg" class="zoom"><img src="../assets/img/games/korama/simple-board.jpg" alt="The current board, with the hidden market and a smaller hand" loading="lazy"></a><figcaption>The current board, with the hidden market and a smaller hand.</figcaption></figure>
+            <figure class="wide-figure small"><a href="../assets/img/games/korama/simple-board.jpg" class="zoom"><img src="../assets/img/games/korama/simple-board.jpg" alt="Current starting board, easier to read" loading="lazy"></a><figcaption>Current starting board, easier to read.</figcaption></figure>
             <ul>
               <li><strong>Lighter turns:</strong> not every turn is a big decision anymore.
                 <ul>
@@ -93,15 +93,23 @@
               </li>
               <li><strong>Imprints:</strong> some cards can be removed from the board in exchange for a permanent effect. This frees up space, and it suits the theme: you let something go, but it stays with you.</li>
             </ul>
-            <figure class="wide-figure small"><a href="../assets/img/games/korama/imprint.jpg" class="zoom"><img src="../assets/img/games/korama/imprint.jpg" alt="An imprintable card: the star lights up, and letting the card go leaves its Imprint" loading="lazy"></a><figcaption>An imprintable card: the star lights up, and letting the card go leaves its Imprint.</figcaption></figure>
             <p><strong>Where the depth went:</strong> there is less to track, but cards still build on each other. Here, Body's path crosses three cards that each spend physique for a reward. Gym Buddy isn't even on the path, but it gives extra happiness every time physique is spent.</p>
             <figure class="wide-figure small plain"><a href="../assets/img/games/korama/tooltips.png" class="zoom"><img src="../assets/img/games/korama/tooltips.png" alt="Swimming Lessons, Chalk Drawing and Hide and Seek each spend physique; Gym Buddy rewards every spend" loading="lazy"></a><figcaption>Swimming Lessons, Chalk Drawing and Hide and Seek each spend physique; Gym Buddy rewards every spend.</figcaption></figure>
             <figure class="wide-figure small"><a href="../assets/img/games/korama/combo.jpg" class="zoom"><img src="../assets/img/games/korama/combo.jpg" alt="Body's path crosses the three cards, while Gym Buddy pays out from outside the path" loading="lazy"></a><figcaption>Body's path crosses the three cards, while Gym Buddy pays out from outside the path.</figcaption></figure>
 
             <h3>5. Where it stands</h3>
-            <p>In my own playtests, these changes worked well together. I could focus on a few strategies and combos without having to keep track of a huge number of things.</p>
-            <p>I know the game inside out, though, so I'm not the best judge of its mental load. The next step is to repeat the round 1–3 playtests with other people and see whether they feel the difference too.</p>
+            <p>In my own playtests, these changes worked well together. I could focus on a few strategies and combos, with far less to keep track of.</p>
+            <p>I know the game inside out, though, so I'm not the best judge of its mental load. The game is still complex, and this is an ongoing process: I'm still looking for ways to reduce complexity and make the board easier to read.</p>
+            <p>The next step is to playtest rounds 1–5 with new players to see if I'm going in the right direction.</p>
           </section>
+
+          <h2>Screenshots</h2>
+          <div class="gallery">
+            <figure><a href="../assets/img/games/korama/screen-1.jpg" class="zoom"><img src="../assets/img/games/korama/screen-1.jpg" alt="Unlocking new cells: each lit cell gives a reward." loading="lazy"></a><figcaption>Unlocking new cells: each lit cell gives a reward.</figcaption></figure>
+            <figure><a href="../assets/img/games/korama/screen-2.jpg" class="zoom"><img src="../assets/img/games/korama/screen-2.jpg" alt="Choosing a background before the run." loading="lazy"></a><figcaption>Choosing a background before the run.</figcaption></figure>
+            <figure><a href="../assets/img/games/korama/screen-3.jpg" class="zoom"><img src="../assets/img/games/korama/screen-3.jpg" alt="A cycle card: it fires again every few turns." loading="lazy"></a><figcaption>A cycle card: it fires again every few turns.</figcaption></figure>
+            <figure><a href="../assets/img/games/korama/screen-4.jpg" class="zoom"><img src="../assets/img/games/korama/screen-4.jpg" alt="Youth: a later round with a bigger board." loading="lazy"></a><figcaption>Youth: a later round with a bigger board.</figcaption></figure>
+          </div>
 
         </div>
         <aside class="facts">
@@ -112,7 +120,7 @@
     </div>
   </main>
   <footer class="site-footer" data-footer></footer>
-  <script src="../assets/js/games.js"></script>
-  <script src="../assets/js/site.js"></script>
+  <script src="../assets/js/games.js?v=2"></script>
+  <script src="../assets/js/site.js?v=2"></script>
 </body>
 </html>
