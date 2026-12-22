@@ -9,7 +9,7 @@ const GAMES = [
   {
     section: "professional",
     title: "Candy Luna Park",
-    meta: "Sole game designer & programmer · 2021–2026",
+    meta: "Sole game designer & programmer - 2021–2026",
     summary: "Candy-themed park management game, coming to Steam in 2027.",
     image: "assets/img/games/candy-luna-park.jpg",
     page: "games/candy-luna-park.html"
@@ -17,7 +17,7 @@ const GAMES = [
   {
     section: "personal",
     title: "KORAMA",
-    meta: "Solo project · in development",
+    meta: "Solo project - in development",
     summary: "Roguelike engine-builder inspired by Balatro and tabletop games.",
     image: "assets/img/games/korama/capsule.jpg",
     page: "games/korama.html"
@@ -25,7 +25,7 @@ const GAMES = [
   {
     section: "personal",
     title: "Color Hex",
-    meta: "Solo project · prototype",
+    meta: "Solo project - prototype",
     summary: "Scenario-based tactical RPG on a 3D hex battlefield.",
     image: "",
     page: "games/color-hex.html"
@@ -41,7 +41,7 @@ const GAMES = [
   {
     section: "jams",
     title: "Jam game 1",
-    meta: "Game jam name · year",
+    meta: "Game jam name - year",
     summary: "Short description of the jam game.",
     image: "",
     page: "games/game-template.html"
@@ -49,7 +49,7 @@ const GAMES = [
   {
     section: "jams",
     title: "Jam game 2",
-    meta: "Game jam name · year",
+    meta: "Game jam name - year",
     summary: "Short description of the jam game.",
     image: "",
     page: "games/game-template.html"
@@ -57,7 +57,7 @@ const GAMES = [
   {
     section: "jams",
     title: "Jam game 3",
-    meta: "Game jam name · year",
+    meta: "Game jam name - year",
     summary: "Short description of the jam game.",
     image: "",
     page: "games/game-template.html"
