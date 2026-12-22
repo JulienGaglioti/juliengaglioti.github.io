@@ -4,6 +4,8 @@
 // section: "professional", "personal" or "jams"
 // image:   path to the card picture (leave "" to show a grey placeholder)
 // page:    the game's own page, inside the "games" folder
+// hidden:  true hides the game everywhere (cards and menus); delete the line to show it again.
+//          A section with no visible games is hidden too (home section and menu).
 
 const GAMES = [
   {
@@ -26,8 +28,8 @@ const GAMES = [
     section: "personal",
     title: "Color Hex",
     meta: "Solo project - prototype",
-    summary: "Scenario-based tactical RPG on a 3D hex battlefield.",
-    image: "",
+    summary: "A tactical RPG where every hex is a source of mana.",
+    image: "assets/img/games/color-hex/capsule.jpg",
     page: "games/color-hex.html"
   },
   {
@@ -36,7 +38,8 @@ const GAMES = [
     meta: "Placeholder",
     summary: "Short description of the project.",
     image: "",
-    page: "games/game-template.html"
+    page: "games/game-template.html",
+    hidden: true
   },
   {
     section: "jams",
@@ -44,7 +47,8 @@ const GAMES = [
     meta: "Game jam name - year",
     summary: "Short description of the jam game.",
     image: "",
-    page: "games/game-template.html"
+    page: "games/game-template.html",
+    hidden: true
   },
   {
     section: "jams",
@@ -52,7 +56,8 @@ const GAMES = [
     meta: "Game jam name - year",
     summary: "Short description of the jam game.",
     image: "",
-    page: "games/game-template.html"
+    page: "games/game-template.html",
+    hidden: true
   },
   {
     section: "jams",
@@ -60,7 +65,8 @@ const GAMES = [
     meta: "Game jam name - year",
     summary: "Short description of the jam game.",
     image: "",
-    page: "games/game-template.html"
+    page: "games/game-template.html",
+    hidden: true
   }
 ];
 

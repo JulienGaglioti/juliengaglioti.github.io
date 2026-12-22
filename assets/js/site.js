@@ -27,6 +27,8 @@
     chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>'
   };
 
+  const visibleGames = GAMES.filter(g => !g.hidden);
+
   const navLinks = [
     { id: "home", label: "Home", href: "index.html" },
     { id: "about", label: "About me", href: "about.html" },
@@ -45,10 +47,10 @@
     if (CONTACT.itch) icons.push(`<a class="icon-link" href="${CONTACT.itch}" target="_blank" rel="noopener" title="itch.io" aria-label="itch.io">${ICONS.itch}</a>`);
     if (CONTACT.discord) icons.push(`<button type="button" class="icon-link" data-copy="${CONTACT.discord}" data-copied="Discord username copied" title="Discord: ${CONTACT.discord} (click to copy)" aria-label="Copy Discord username">${ICONS.discord}</button>`);
 
-    const links = navLinks.map(l => {
+    const links = navLinks.filter(l => !l.menu || visibleGames.some(g => g.section === l.menu)).map(l => {
       const cls = l.id === current ? ' class="active"' : "";
       if (!l.menu) return `<a href="${root}${l.href}"${cls}>${l.label}</a>`;
-      const games = GAMES.filter(g => g.section === l.menu)
+      const games = visibleGames.filter(g => g.section === l.menu)
         .map(g => `<a href="${root}${g.page}">${g.title}</a>`).join("");
       return `
         <div class="nav-item">
@@ -138,7 +140,10 @@
   // Game cards: any element with data-cards="professional" (or personal / jams)
   document.querySelectorAll("[data-cards]").forEach(el => {
     const section = el.dataset.cards;
-    el.innerHTML = GAMES.filter(g => g.section === section)
+    const list = visibleGames.filter(g => g.section === section);
+    const box = el.closest(".section");
+    if (!list.length && box) { box.hidden = true; return; }
+    el.innerHTML = list
       .map(g => {
         const img = g.image
           ? `<img class="card-img" src="${root}${g.image}" alt="${g.title}">`
