@@ -43,12 +43,11 @@ const GAMES = [
   },
   {
     section: "jams",
-    title: "Jam game 1",
-    meta: "Game jam name - year",
-    summary: "Short description of the jam game.",
-    image: "",
-    page: "games/game-template.html",
-    hidden: true
+    title: "Sparrrkling Depths",
+    meta: "Global Game Jam - 2025",
+    summary: "A base defense game where you protect your bubble of safety from sea creatures.",
+    image: "assets/img/games/sparrrkling-depths/capsule.png",
+    page: "games/sparrrkling-depths.html"
   },
   {
     section: "jams",
