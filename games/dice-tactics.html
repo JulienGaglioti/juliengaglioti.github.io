@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dice Tactics - Julien Gaglioti</title>
+  <meta name="description" content="Julien Gaglioti, game designer focused on systems and technical design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3">
+</head>
+<body data-page="jams" data-root="../">
+  <header class="site-header" data-header></header>
+  <main>
+    <div class="wrap">
+
+      <a class="back" href="../jams.html">← Game jams</a>
+      <div class="game-header">
+        <h1>Dice Tactics</h1>
+        <p class="tagline">A tactics game where the dice you roll each round set your characters' stats.</p>
+      </div>
+      <div class="game-layout">
+        <div class="game-text">
+          <figure class="wide-figure"><a href="../assets/img/games/dice-tactics/capsule.jpg" class="zoom"><img src="../assets/img/games/dice-tactics/capsule.jpg" alt="Dice Tactics"></a></figure>
+
+          <h2>Overview</h2>
+          <p>A turn-based tactics game where every round starts with a dice roll. You place your dice on your characters' stats, and some colour combinations unlock powerful skills.</p>
+          <p>A solo project, developed in around 2 days for the GMTK Game Jam 2022. The 3D models are by Kay Lousberg.</p>
+
+          <h2>How to play</h2>
+          <h3>Round start: dice placement</h3>
+          <p>At the start of each round, every character rolls their dice. Each die face has a value and a colour. Place your dice in the character slots to set their stats for the rest of the round:</p>
+          <ul>
+            <li><strong>Initiative:</strong> turn order (higher values act first).</li>
+            <li><strong>Movement:</strong> the maximum number of cells the character can move.</li>
+            <li><strong>Attack:</strong> the damage dealt by the character's attack.</li>
+          </ul>
+          <p>Some colour combinations activate a passive skill (shown in the top right of the screen), so keep both stats and skills in mind. Confirm with the "Start round" button.</p>
+          <h3>Character turn: act</h3>
+          <p>On their turn, characters can move several times, up to their movement stat, but can only attack once. Drag a character to move (blue cells show the movement range), then click a unit to attack (red cells show the attack range).</p>
+          <h3>Class talents</h3>
+          <p>Once per round, each character can change the result of a die: the warrior can raise or lower its value, the ranger can reroll it, and the mage can change its colour. Drag a die onto the talent icon to use it.</p>
+          <h3>Skills and items</h3>
+          <p>Use specific colour combinations to unleash powerful skills, and meet number conditions to make the most of your items.</p>
+
+          <h2>Screenshots</h2>
+          <div class="gallery">
+            <figure><a href="../assets/img/games/dice-tactics/screen-1.png" class="zoom"><img src="../assets/img/games/dice-tactics/screen-1.png" alt="Dice Tactics screenshot 1" loading="lazy"></a></figure>
+            <figure><a href="../assets/img/games/dice-tactics/screen-2.png" class="zoom"><img src="../assets/img/games/dice-tactics/screen-2.png" alt="Dice Tactics screenshot 2" loading="lazy"></a></figure>
+            <figure><a href="../assets/img/games/dice-tactics/screen-3.png" class="zoom"><img src="../assets/img/games/dice-tactics/screen-3.png" alt="Dice Tactics screenshot 3" loading="lazy"></a></figure>
+          </div>
+        </div>
+        <aside class="facts">
+          <dl><dt>Role</dt><dd>Game designer, programmer</dd><dt>Team</dt><dd>Solo</dd><dt>Game jam</dt><dd>GMTK Game Jam 2022</dd><dt>Made in</dt><dd>About 2 days</dd><dt>Engine</dt><dd>Unity, C#</dd></dl>
+          <a class="btn primary" href="https://juliengaglioti.itch.io/dicetactics" target="_blank" rel="noopener">Play on itch.io</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer" data-footer></footer>
+  <script src="../assets/js/games.js?v=3"></script>
+  <script src="../assets/js/site.js?v=3"></script>
+</body>
+</html>

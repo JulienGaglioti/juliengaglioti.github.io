@@ -59,12 +59,11 @@ const GAMES = [
   },
   {
     section: "jams",
-    title: "Jam game 3",
-    meta: "Game jam name - year",
-    summary: "Short description of the jam game.",
-    image: "",
-    page: "games/game-template.html",
-    hidden: true
+    title: "Dice Tactics",
+    meta: "GMTK Game Jam - 2022",
+    summary: "A tactics game where the dice you roll each round set your characters' stats.",
+    image: "assets/img/games/dice-tactics/capsule.jpg",
+    page: "games/dice-tactics.html"
   }
 ];
 
