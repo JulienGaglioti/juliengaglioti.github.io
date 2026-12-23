@@ -51,12 +51,11 @@ const GAMES = [
   },
   {
     section: "jams",
-    title: "Jam game 2",
-    meta: "Game jam name - year",
-    summary: "Short description of the jam game.",
-    image: "",
-    page: "games/game-template.html",
-    hidden: true
+    title: "ÜberTuber",
+    meta: "Global Game Jam - 2023",
+    summary: "A first-person shooter with farming mechanics, where crops grow into ammo.",
+    image: "assets/img/games/uber-tuber/capsule.jpg",
+    page: "games/uber-tuber.html"
   },
   {
     section: "jams",
